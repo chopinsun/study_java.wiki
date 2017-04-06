@@ -1,1 +1,1 @@
-[!jvm][https://github.com/chopinsun/study_java/wiki]
+[jvm](https://github.com/chopinsun/study_java/wiki/JVM)
